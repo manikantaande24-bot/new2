@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ram Weds Sita</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+    background: #f8f1e7;
+    color: #4a3328;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+}
+
+:root {
+    --cream: #f8f1e7;
+    --cream-dark: #eee0cf;
+    --brown: #4a3328;
+    --brown-light: #765849;
+    --gold: #b18a4a;
+    --gold-light: #d4b477;
+    --white: #fffdf9;
+}
+
+
+/* =========================================================
+   SECTION COMMON STYLES
+========================================================= */
+
+.section {
+    position: relative;
+    padding: 100px 20px;
+    overflow: hidden;
+}
+
+.section-inner {
+    width: min(1100px, 100%);
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-size: clamp(40px, 6vw, 65px);
+    font-weight: 500;
+    line-height: 1;
+    color: var(--brown);
+}
+
+.section-heading p {
+    max-width: 600px;
+    margin: 18px auto 0;
+    font-size: 19px;
+    color: var(--brown-light);
+    line-height: 1.6;
+}
+
+.gold-line {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+
+/* =========================================================
+   SECTION 1 - EXISTING PARALLAX HERO
+========================================================= */
+
+.parallax {
+    position: relative;
+    width: min(100vw, 56.25vh);
+    aspect-ratio: 9 / 16;
+    height: auto;
+    min-height: 0;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.sky {
+    position: fixed;
+    inset: 0;
+    background: url("assets/skybg.png") center center/cover no-repeat;
+    z-index: -10;
+}
+
+.parallax-layer {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.temple {
+    z-index: 2;
+}
+
+.temple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 42%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.couple {
+    z-index: 3;
+}
+
+.couple img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 46%;
+    max-width: 520px;
+    object-fit: contain;
+}
+
+.trees {
+    z-index: 5;
+    left: 0;
+    transform: none;
+}
+
+.trees img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.title {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+    color: white;
+    text-shadow: 0 4px 12px rgba(0,0,0,.35);
+    width: 100%;
+}
+
+.title h1 {
+    font-size: 70px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.title p {
+    margin-top: 8px;
+    font-size: 20px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+.content {
+    position: absolute;
+    top: 150vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+
+.parallax-layer,
+.title {
+    will-change: transform;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+}
+
+
+/* =========================================================
+   SECTION 2 - BRIDE & GROOM
+========================================================= */
+
+#couple-section {
+    background:
+        radial-gradient(circle at 12% 12%, rgba(177,138,74,.10), transparent 24%),
+        radial-gradient(circle at 88% 82%, rgba(177,138,74,.08), transparent 25%),
+        var(--cream);
+    position: relative;
+}
+
+#couple-section::before,
+#couple-section::after {
+    content: "❧";
+    position: absolute;
+    color: rgba(177,138,74,.35);
+    font-size: 72px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+#couple-section::before {
+    top: 30px;
+    left: 18px;
+    transform: rotate(-25deg);
+}
+
+#couple-section::after {
+    right: 18px;
+    bottom: 30px;
+    transform: rotate(155deg);
+}
+
+#couple-section .section-inner {
+    max-width: 1120px;
+}
+
+#couple-section .section-heading {
+    margin-bottom: 48px;
+}
+
+#couple-section .section-label {
+    display: none;
+}
+
+#couple-section .section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 6vw, 62px);
+    font-weight: 500;
+    line-height: .95;
+    color: var(--brown);
+}
+
+#couple-section .section-heading h2::after {
+    content: "";
+    display: block;
+    width: 95px;
+    height: 1px;
+    background: var(--gold);
+    margin: 22px auto 0;
+}
+
+#couple-section .gold-line {
+    display: none;
+}
+
+#couple-section .section-heading p {
+    max-width: 650px;
+    margin-top: 22px;
+    font-size: clamp(18px, 2vw, 21px);
+    line-height: 1.55;
+    color: var(--brown);
+}
+
+.couple-divider {
+    width: min(430px, 75%);
+    margin: 0 auto 55px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--gold);
+}
+
+.couple-divider::before,
+.couple-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(177,138,74,.65);
+}
+
+.couple-divider span {
+    font-size: 23px;
+    line-height: 1;
+}
+
+.couple-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.couple-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: clamp(35px, 5vw, 75px);
+}
+
+/* First row: IMAGE LEFT — TEXT RIGHT */
+.couple-row:first-child .couple-photo {
+    order: 1;
+}
+
+.couple-row:first-child .couple-info {
+    order: 2;
+}
+
+/* Second row: TEXT LEFT — IMAGE RIGHT */
+.couple-row.reverse .couple-info {
+    order: 1;
+}
+
+.couple-row.reverse .couple-photo {
+    order: 2;
+}
+
+.couple-photo {
+    position: relative;
+    width: min(100%, 500px);
+    aspect-ratio: 500 / 520;
+    height: auto;
+    margin: auto;
+    padding: 9px;
+    background: rgba(255,253,249,.82);
+    border: 1px solid var(--gold);
+    border-radius: 31% 31% 8px 8px;
+    overflow: hidden;
+}
+
+.couple-photo::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border: 1px solid rgba(177,138,74,.75);
+    border-radius: 30% 30% 4px 4px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.couple-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    border-radius: 29% 29% 3px 3px;
+}
+
+.couple-info {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.couple-info .person-role {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--brown);
+}
+
+.couple-info .person-role::before,
+.couple-info .person-role::after {
+    content: "❧";
+    color: var(--gold);
+    font-size: 18px;
+    margin: 0 13px;
+}
+
+.couple-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(58px, 7vw, 88px);
+    font-style: italic;
+    font-weight: 500;
+    line-height: .95;
+    color: #9a681e;
+    margin: 12px 0 25px;
+}
+
+.couple-info .info-divider {
+    width: 155px;
+    height: 1px;
+    margin: 0 auto 25px;
+    background: rgba(177,138,74,.75);
+    position: relative;
+}
+
+.couple-info .info-divider::after {
+    content: "✿";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -52%);
+    padding: 0 10px;
+    background: var(--cream);
+    color: var(--gold);
+    font-size: 17px;
+}
+
+.couple-info p {
+    font-size: clamp(18px, 2vw, 22px);
+    line-height: 1.45;
+    color: var(--brown);
+}
+
+.couple-info strong {
+    font-weight: 600;
+}
+
+.and-symbol,
+.parents-row {
+    display: none;
+}
+
+
+/* =========================================================
+   SECTION 3 - MUHURTHAM
+========================================================= */
+
+#muhurtham {
+    position: relative;
+    padding: 0;
+    width: 100%;
+    min-height: 0;
+    overflow: hidden;
+    background: #2b1b12;
+    color: var(--cream);
+    isolation: isolate;
+}
+
+#muhurtham .section-inner {
+    width: 100%;
+    max-width: none;
+    height: auto;
+    margin: 0;
+    position: relative;
+}
+
+.muhurtham-stage {
+    position: relative;
+    width: min(100vw, 56.25vh);
+    aspect-ratio: 9 / 16;
+    height: auto;
+    margin: 0 auto;
+    overflow: hidden;
+    background: #76502f;
+    isolation: isolate;
+}
+
+.muhurtham-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    object-fit: cover;
+    object-position: center center;
+    will-change: transform;
+}
+
+/* COUPLE - 9:16 aspect ratio aligned */
+.muhurtham-couple {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    pointer-events: none;
+    will-change: transform, opacity;
+    transform: translate3d(80%, 0, 0);
+    opacity: 0;
+}
+
+.muhurtham-couple img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+.muhurtham-pillar {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.muhurtham-pillar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+.muhurtham-shade {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 12, 7, .30) 0%,
+            rgba(20, 12, 7, .10) 42%,
+            transparent 72%
+        );
+}
+
+.muhurtham-card {
+    position: absolute;
+    z-index: 6;
+    top: 0;
+    left: 0;
+    width: 57%;
+    height: 100%;
+    margin: 0;
+    padding: 10% 4% 8%;
+    border: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background: transparent;
+    box-sizing: border-box;
+    opacity: 1;
+    transform: none;
+}
+
+.muhurtham-card::before,
+.muhurtham-card::after {
+    display: none;
+}
+
+.muhurtham-ornament {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    color: #e9c46b;
+    margin-bottom: 3%;
+    text-shadow: 0 3px 8px rgba(0,0,0,.30);
+}
+
+.muhurtham-ornament::before,
+.muhurtham-ornament::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(239,202,110,.95));
+}
+
+.muhurtham-ornament::after {
+    background: linear-gradient(90deg, rgba(239,202,110,.95), transparent);
+}
+
+.muhurtham-ornament span {
+    font-size: clamp(16px, 2.4vw, 27px);
+    line-height: 1;
+}
+
+.muhurtham-card .small {
+    font-family: 'Cormorant Garamond', serif;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: clamp(17px, 2.6vw, 28px);
+    line-height: 1;
+    color: #fff7dc;
+    text-shadow: 0 3px 10px rgba(0,0,0,.48);
+    white-space: nowrap;
+}
+
+.muhurtham-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(52px, 7.5vw, 90px);
+    font-style: italic;
+    font-weight: 500;
+    line-height: .82;
+    letter-spacing: -2px;
+    margin: 3% 0 4%;
+    color: #f1ca70;
+    text-shadow:
+        0 2px 0 rgba(255,255,255,.22),
+        0 5px 14px rgba(0,0,0,.42);
+}
+
+.muhurtham-card h3::before {
+    content: "";
+    display: none;
+}
+
+.muhurtham-card h3::after {
+    content: "✦ ❦ ✦";
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(14px, 2vw, 21px);
+    font-style: normal;
+    letter-spacing: 2px;
+    color: #e9c46b;
+    margin: 10% auto 0;
+}
+
+.muhurtham-card .date {
+    position: relative;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(14px, 2vw, 22px);
+    line-height: 1.25;
+    color: #fff3cc;
+    margin-top: 0;
+    text-shadow: 0 3px 9px rgba(0,0,0,.48);
+}
+
+.muhurtham-card .date::before {
+    content: "SAVE THE DATE";
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(7px, 1vw, 10px);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    color: #f0cf7b;
+}
+
+.muhurtham-details {
+    margin-top: 7%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+}
+
+.detail-item {
+    width: 100%;
+    text-align: center;
+}
+
+.detail-item span {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 7px;
+    letter-spacing: 2px;
+    color: #e6bd64;
+    text-transform: uppercase;
+    margin-bottom: 2px;
+}
+
+.detail-item strong {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(17px, 2.5vw, 27px);
+    font-weight: 500;
+    line-height: 1.05;
+    color: #fff4d3;
+    text-shadow: 0 3px 8px rgba(0,0,0,.40);
+}
+
+.muhurtham-clock {
+    margin-top: 7%;
+    color: #f0c96f;
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1;
+    text-shadow: 0 4px 10px rgba(0,0,0,.40);
+}
+
+.muhurtham-bottom-ornament {
+    position: absolute;
+    z-index: 7;
+    left: 4%;
+    right: 4%;
+    bottom: 2.5%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #e9c36a;
+    pointer-events: none;
+}
+
+.muhurtham-bottom-ornament::before,
+.muhurtham-bottom-ornament::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(232,193,99,.85);
+}
+
+.muhurtham-bottom-ornament span {
+    font-size: clamp(15px, 2.5vw, 25px);
+    line-height: 1;
+    text-shadow: 0 2px 8px rgba(0,0,0,.35);
+}
+
+@media(max-width: 768px) {
+
+    .muhurtham-stage {
+        width: 100vw;
+        max-width: none;
+        aspect-ratio: 9 / 16;
+    }
+
+    .muhurtham-card {
+        width: 58%;
+        padding: 9% 3.5% 8%;
+    }
+
+    .muhurtham-card .small {
+        font-size: clamp(16px, 5vw, 23px);
+    }
+
+    .muhurtham-card h3 {
+        font-size: clamp(48px, 15vw, 78px);
+        margin: 3% 0 4%;
+    }
+
+    .muhurtham-card .date {
+        font-size: clamp(13px, 4vw, 18px);
+    }
+
+    .muhurtham-details {
+        margin-top: 6%;
+        gap: 8px;
+    }
+
+    .detail-item strong {
+        font-size: clamp(17px, 5vw, 23px);
+    }
+
+    .muhurtham-clock {
+        margin-top: 6%;
+        font-size: clamp(30px, 10vw, 40px);
+    }
+
+    .muhurtham-bottom-ornament {
+        bottom: 2%;
+    }
+}
+
+
+/* =========================================================
+   SECTION 4 - EVENTS
+========================================================= */
+
+#events {
+    background: #fffaf3;
+}
+
+.timeline {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: rgba(177,138,74,.4);
+    transform: translateX(-50%);
+}
+
+.event {
+    width: 50%;
+    padding: 20px 50px;
+    position: relative;
+}
+
+.event:nth-child(odd) {
+    text-align: right;
+    left: 0;
+}
+
+.event:nth-child(even) {
+    left: 50%;
+}
+
+.event-dot {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border: 2px solid var(--gold);
+    background: var(--cream);
+    border-radius: 50%;
+    top: 32px;
+}
+
+.event:nth-child(odd) .event-dot {
+    right: -6px;
+}
+
+.event:nth-child(even) .event-dot {
+    left: -6px;
+}
+
+.event-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+.event h3 {
+    font-size: 34px;
+    font-weight: 500;
+    margin: 6px 0;
+}
+
+.event p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--brown-light);
+}
+
+.event-time {
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   SECTION 5 - VENUE
+========================================================= */
+
+#venue {
+    background: var(--cream-dark);
+}
+
+.venue-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 430px;
+    border: 1px solid rgba(177,138,74,.35);
+}
+
+.venue-info {
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.venue-info .label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.venue-info h3 {
+    font-size: 43px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.venue-info p {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--brown-light);
+}
+
+.map-button {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: 1px solid var(--gold);
+    color: var(--brown);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
+
+.map-button:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.map {
+    min-height: 430px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 430px;
+    border: 0;
+    filter: sepia(20%);
+}
+
+
+/* =========================================================
+   SECTION 6 - GALLERY
+========================================================= */
+
+#gallery {
+    background: var(--cream);
+}
+
+.gallery-wrap {
+    position: relative;
+    max-width: 950px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.gallery-track {
+    display: flex;
+    transition: transform .6s cubic-bezier(.22,.61,.36,1);
+}
+
+.gallery-slide {
+    min-width: 100%;
+    padding: 0 10px;
+}
+
+.gallery-slide img {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.gallery-nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.gallery-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.gallery-btn:hover {
+    background: var(--gold);
+    color: white;
+}
+
+.gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.gallery-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #cdbfae;
+    cursor: pointer;
+}
+
+.gallery-dot.active {
+    background: var(--gold);
+}
+
+
+/* =========================================================
+   SECTION 7 - COUNTDOWN
+========================================================= */
+
+#countdown {
+    background:
+        linear-gradient(rgba(74,51,40,.9), rgba(74,51,40,.9)),
+        url("assets/skybg.png") center/cover;
+    color: white;
+}
+
+#countdown .section-heading h2 {
+    color: var(--cream);
+}
+
+#countdown .section-label {
+    color: var(--gold-light);
+}
+
+.countdown-box {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(212,180,119,.5);
+    border-bottom: 1px solid rgba(212,180,119,.5);
+}
+
+.counter-item {
+    text-align: center;
+    padding: 35px 15px;
+    border-right: 1px solid rgba(212,180,119,.25);
+}
+
+.counter-item:last-child {
+    border-right: 0;
+}
+
+.counter-number {
+    font-size: clamp(42px, 7vw, 70px);
+    line-height: 1;
+    font-weight: 500;
+    color: var(--cream);
+}
+
+.counter-label {
+    margin-top: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+}
+
+.countdown-message {
+    text-align: center;
+    margin-top: 35px;
+    font-size: 22px;
+}
+
+
+/* =========================================================
+   SECTION 8 - FOOTER
+========================================================= */
+
+footer {
+    background: #30231d;
+    color: var(--cream);
+    padding: 75px 20px 30px;
+    text-align: center;
+}
+
+.footer-names {
+    font-size: clamp(45px, 8vw, 75px);
+    font-weight: 500;
+}
+
+.footer-date {
+    margin-top: 10px;
+    color: var(--gold-light);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.footer-line {
+    width: 70px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.footer-message {
+    font-size: 20px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+    color: #d8c9b8;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.1);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9d8d80;
+}
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .9s ease, transform .9s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width: 768px) {
+
+    .title h1 {
+        font-size: 42px;
+    }
+
+    .title p {
+        font-size: 15px;
+        letter-spacing: 4px;
+    }
+
+    .temple img {
+        width: 85%;
+    }
+
+    .couple img {
+        width: 90%;
+    }
+
+    .section {
+        padding: 75px 18px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    /* Couple */
+
+    #couple-section {
+        padding-top: 70px;
+        padding-bottom: 75px;
+    }
+
+    #couple-section::before,
+    #couple-section::after {
+        font-size: 48px;
+    }
+
+    #couple-section .section-heading {
+        margin-bottom: 35px;
+    }
+
+    #couple-section .section-heading p {
+        padding: 0 8px;
+        font-size: 18px;
+    }
+
+    .couple-divider {
+        margin-bottom: 40px;
+    }
+
+    .couple-layout {
+        gap: 52px;
+    }
+
+    .couple-row,
+    .couple-row.reverse {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: center;
+        gap: 12px;
+    }
+
+    .couple-row:first-child .couple-photo {
+        order: 1;
+    }
+
+    .couple-row:first-child .couple-info {
+        order: 2;
+    }
+
+    .couple-row.reverse .couple-info {
+        order: 1;
+    }
+
+    .couple-row.reverse .couple-photo {
+        order: 2;
+    }
+
+    .couple-photo {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 500 / 520;
+        padding: 7px;
+        border-radius: 31% 31% 7px 7px;
+    }
+
+    .couple-photo::before {
+        inset: 4px;
+        border-radius: 30% 30% 4px 4px;
+    }
+
+    .couple-photo img {
+        border-radius: 29% 29% 3px 3px;
+        object-position: center center;
+    }
+
+    .couple-info {
+        padding: 0 4px;
+        min-width: 0;
+    }
+
+    .couple-info .person-role {
+        font-size: 18px;
+    }
+
+    .couple-info h3 {
+        font-size: clamp(38px, 12vw, 62px);
+        margin: 10px 0 20px;
+    }
+
+    .couple-info p {
+        font-size: 18px;
+    }
+
+    /* Muhurtham */
+
+    #muhurtham {
+        min-height: 177.78vw;
+        height: min(177.78vw, 100vh);
+        max-height: 1000px;
+    }
+
+    .muhurtham-stage {
+        width: 100%;
+        min-height: 100%;
+    }
+
+    .muhurtham-card {
+        width: 66%;
+        padding: 48px 14px 62px;
+        background: linear-gradient(90deg, rgba(53,32,19,.34), rgba(53,32,19,.10) 86%, transparent);
+    }
+
+    .muhurtham-ornament {
+        width: 90%;
+        gap: 8px;
+        margin-bottom: 15px;
+    }
+
+    .muhurtham-ornament span {
+        font-size: 25px;
+    }
+
+    .muhurtham-card .small {
+        font-size: 20px;
+    }
+
+    .muhurtham-card h3 {
+        font-size: clamp(50px, 15vw, 78px);
+        margin: 14px 0 20px;
+    }
+
+    .muhurtham-card .date {
+        font-size: 17px;
+    }
+
+    .muhurtham-card .date::before {
+        font-size: 8px;
+        letter-spacing: 2.5px;
+        margin-bottom: 11px;
+    }
+
+    .muhurtham-details {
+        width: 100%;
+        gap: 14px;
+        margin-top: 23px;
+    }
+
+    .detail-item span {
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+
+    .detail-item strong {
+        font-size: 21px;
+    }
+
+    .muhurtham-clock {
+        margin-top: 17px;
+        font-size: 36px;
+    }
+
+    .muhurtham-bottom-ornament {
+        left: 5%;
+        right: 5%;
+        bottom: 16px;
+    }
+
+    /* Events */
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .event,
+    .event:nth-child(even) {
+        width: 100%;
+        left: 0;
+        text-align: left;
+        padding: 20px 15px 25px 40px;
+    }
+
+    .event:nth-child(odd) {
+        text-align: left;
+    }
+
+    .event-dot,
+    .event:nth-child(odd) .event-dot,
+    .event:nth-child(even) .event-dot {
+        left: 4px;
+        right: auto;
+    }
+
+    /* Venue */
+
+    .venue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venue-info {
+        padding: 40px 25px;
+    }
+
+    .venue-info h3 {
+        font-size: 36px;
+    }
+
+    .map,
+    .map iframe {
+        min-height: 300px;
+    }
+
+    /* Gallery */
+
+    .gallery-slide img {
+        height: 430px;
+    }
+
+    /* Countdown */
+
+    .countdown-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .counter-item:nth-child(2) {
+        border-right: 0;
+    }
+
+    .counter-item:nth-child(1),
+    .counter-item:nth-child(2) {
+        border-bottom: 1px solid rgba(212,180,119,.25);
+    }
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     SECTION 1 - EXISTING HERO
+===================================================== -->
+
+<div class="parallax">
+
+    <div class="sky"></div>
+
+    <div class="parallax-layer temple" id="temple">
+        <img src="assets/templebg.png" alt="Temple Background">
+    </div>
+
+    <div class="parallax-layer couple" id="couple">
+        <img src="assets/coupleimg.png" alt="Ram and Sita">
+    </div>
+
+    <div class="parallax-layer trees" id="trees">
+        <img src="assets/treesbg.png" alt="Trees Foreground">
+    </div>
+
+    <div class="title" id="title">
+        <h1>Ram & Sita</h1>
+        <p>Wedding Invitation</p>
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     SECTION 2 - BRIDE & GROOM
+===================================================== -->
+
+<section class="section" id="couple-section">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+            <div class="section-label">Two Souls · One Journey</div>
+            <h2>Meet The Couple</h2>
+            <div class="gold-line"></div>
+            <p>
+                With the blessings of our beloved families,
+                we begin a beautiful new chapter together.
+            </p>
+        </div>
+
+        <div class="couple-divider reveal">
+            <span>♥</span>
+        </div>
+
+        <div class="couple-layout">
+
+            <!-- Groom: photo left, details right -->
+            <div class="couple-row">
+
+                <div class="couple-photo reveal">
+                    <img src="assets/GroomImg.png" alt="Ram">
+                </div>
+
+                <div class="couple-info reveal">
+                    <div class="person-role">The Groom</div>
+                    <h3>Ram</h3>
+                    <div class="info-divider"></div>
+                    <p>
+                        Son of<br>
+                        <strong>Mr. Raghav Sharma</strong> &amp;<br>
+                        <strong>Mrs. Kausalya Sharma</strong>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Bride: details left, photo right -->
+            <div class="couple-row reverse">
+
+                <div class="couple-info reveal">
+                    <div class="person-role">The Bride</div>
+                    <h3>Sita</h3>
+                    <div class="info-divider"></div>
+                    <p>
+                        Daughter of<br>
+                        <strong>Mr. Janaka Rao</strong> &amp;<br>
+                        <strong>Mrs. Sunaina Rao</strong>
+                    </p>
+                </div>
+
+                <div class="couple-photo reveal">
+                    <img src="assets/BrideImg.png" alt="Sita">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 3 - MUHURTHAM
+===================================================== -->
+
+<section class="section" id="muhurtham">
+
+    <div class="section-inner">
+
+        <div class="muhurtham-stage">
+
+            <!-- Layer 1: Background -->
+            <img
+                class="muhurtham-bg"
+                src="assets/CoupleDipPosebg.png"
+                alt="Temple Background">
+
+            <!-- Layer 2: Couple Layer -->
+            <div class="muhurtham-couple" id="muhurthamCouple" aria-hidden="true">
+                <img
+                    src="assets/CoupleDipPose (1).png"
+                    alt="Ram and Sita Dip Pose">
+            </div>
+
+            <!-- Layer 3: Pillar Layer -->
+            <div class="muhurtham-pillar" id="muhurthamPillar" aria-hidden="true">
+                <img
+                    src="assets/CoupleDipPosePillar.png"
+                    alt="Temple Pillar Overlay">
+            </div>
+
+            <div class="muhurtham-shade" aria-hidden="true"></div>
+
+            <div class="muhurtham-card">
+
+                <div class="muhurtham-ornament" aria-hidden="true">
+                    <span>❦</span>
+                </div>
+
+                <div class="small">
+                    We’re Getting
+                </div>
+
+                <h3>Married</h3>
+
+                <div class="date">
+                    Sunday · 15 November 2026
+                </div>
+
+                <div class="muhurtham-details">
+
+                    <div class="detail-item">
+                        <span>Muhurtham</span>
+                        <strong>10:30 AM</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>Venue</span>
+                        <strong>Sri Lakshmi Convention</strong>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>City</span>
+                        <strong>Hyderabad</strong>
+                    </div>
+
+                </div>
+
+                <div class="muhurtham-clock" aria-hidden="true">◷</div>
+
+            </div>
+
+            <div class="muhurtham-bottom-ornament" aria-hidden="true">
+                <span>❦</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 4 - WEDDING EVENTS
+===================================================== -->
+
+<section class="section" id="events">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Celebrate With Us
+            </div>
+
+            <h2>Wedding Events</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Join us as we celebrate every beautiful moment
+                leading to our special day.
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Friday · 13 November
+                </div>
+
+                <h3>Haldi</h3>
+
+                <p>
+                    A joyful celebration filled with
+                    turmeric, laughter and family blessings.
+                </p>
+
+                <div class="event-time">
+                    10:00 AM · Bride's Residence
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Friday · 13 November
+                </div>
+
+                <h3>Mehendi</h3>
+
+                <p>
+                    An evening of beautiful mehendi,
+                    music, dance and celebrations.
+                </p>
+
+                <div class="event-time">
+                    6:00 PM · Garden Hall
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Saturday · 14 November
+                </div>
+
+                <h3>Sangeet</h3>
+
+                <p>
+                    An unforgettable night of performances,
+                    music and family fun.
+                </p>
+
+                <div class="event-time">
+                    7:00 PM · Grand Ballroom
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Sunday · 15 November
+                </div>
+
+                <h3>Wedding</h3>
+
+                <p>
+                    The sacred wedding ceremony where
+                    two hearts become one.
+                </p>
+
+                <div class="event-time">
+                    10:30 AM · Sri Lakshmi Convention
+                </div>
+
+            </div>
+
+
+            <div class="event reveal">
+
+                <div class="event-dot"></div>
+
+                <div class="event-date">
+                    Sunday · 15 November
+                </div>
+
+                <h3>Reception</h3>
+
+                <p>
+                    Dinner, blessings and a beautiful evening
+                    with everyone we love.
+                </p>
+
+                <div class="event-time">
+                    7:00 PM · Sri Lakshmi Convention
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 5 - VENUE
+===================================================== -->
+
+<section class="section" id="venue">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Where We Celebrate
+            </div>
+
+            <h2>The Venue</h2>
+
+            <div class="gold-line"></div>
+
+        </div>
+
+
+        <div class="venue-grid reveal">
+
+            <div class="venue-info">
+
+                <div class="label">
+                    Wedding & Reception
+                </div>
+
+                <h3>
+                    Sri Lakshmi Convention
+                </h3>
+
+                <p>
+                    Road No. 12, Jubilee Hills,<br>
+                    Hyderabad, Telangana 500033
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Jubilee+Hills+Hyderabad"
+                    target="_blank"
+                    class="map-button">
+                    Get Directions
+                </a>
+
+            </div>
+
+
+            <div class="map">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Jubilee%20Hills%20Hyderabad&output=embed"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 6 - GALLERY
+===================================================== -->
+
+<section class="section" id="gallery">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Our Memories
+            </div>
+
+            <h2>Gallery</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                A few beautiful moments from our journey together.
+            </p>
+
+        </div>
+
+
+        <div class="gallery-wrap reveal">
+
+            <div class="gallery-track" id="galleryTrack">
+
+                <div class="gallery-slide">
+                    <img src="assets/gallery1.jpg" alt="Ram and Sita">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/gallery2.jpg" alt="Wedding Memories">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/gallery3.jpg" alt="Couple Memories">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/gallery4.jpg" alt="Wedding Celebration">
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="assets/gallery5.jpg" alt="Beautiful Memories">
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="gallery-nav">
+
+            <button class="gallery-btn" id="prevBtn">
+                ←
+            </button>
+
+            <button class="gallery-btn" id="nextBtn">
+                →
+            </button>
+
+        </div>
+
+
+        <div class="gallery-dots" id="galleryDots"></div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 7 - COUNTDOWN
+===================================================== -->
+
+<section class="section" id="countdown">
+
+    <div class="section-inner">
+
+        <div class="section-heading reveal">
+
+            <div class="section-label">
+                Counting Every Moment
+            </div>
+
+            <h2>Until We Say "I Do"</h2>
+
+            <div class="gold-line"></div>
+
+        </div>
+
+
+        <div class="countdown-box reveal">
+
+            <div class="counter-item">
+                <div class="counter-number" id="days">00</div>
+                <div class="counter-label">Days</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="hours">00</div>
+                <div class="counter-label">Hours</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="minutes">00</div>
+                <div class="counter-label">Minutes</div>
+            </div>
+
+            <div class="counter-item">
+                <div class="counter-number" id="seconds">00</div>
+                <div class="counter-label">Seconds</div>
+            </div>
+
+        </div>
+
+
+        <div class="countdown-message reveal">
+            We can't wait to celebrate with you.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SECTION 8 - FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-names">
+        Ram & Sita
+    </div>
+
+    <div class="footer-date">
+        15 · 11 · 2026
+    </div>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-message">
+        Your presence, love and blessings will make
+        our wedding celebration even more special.
+    </div>
+
+    <div class="footer-bottom">
+        MADE WITH LOVE · RAM & SITA · 2026
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+/* =========================================================
+   EXISTING PARALLAX
+========================================================= */
+
+const temple = document.getElementById("temple");
+const couple = document.getElementById("couple");
+const trees = document.getElementById("trees");
+const title = document.getElementById("title");
+
+let target = 0;
+let current = 0;
+
+window.addEventListener("scroll", () => {
+    target = window.scrollY;
+}, { passive: true });
+
+function render() {
+
+    current += (target - current) * 0.08;
+
+    trees.style.transform =
+        `translate3d(0, ${current * 0.75}px, 0)`;
+
+    title.style.transform =
+        `translate3d(-50%, ${current * 0.55}px, 0)`;
+
+    couple.style.transform =
+        `translate3d(-50%, ${current * 0.45}px, 0)`;
+
+    temple.style.transform =
+        `translate3d(-50%, ${current * 0.25}px, 0)`;
+
+    requestAnimationFrame(render);
+}
+
+render();
+
+
+/* =========================================================
+   SCROLL REVEAL
+========================================================= */
+
+const revealElements =
+    document.querySelectorAll(".reveal");
+
+const revealObserver =
+    new IntersectionObserver(
+        (entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                }
+
+            });
+
+        },
+        {
+            threshold: 0.12
+        }
+    );
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+/* =========================================================
+   SECTION 3 PARALLAX (UPDATED)
+========================================================= */
+
+const muhurthamSection = document.getElementById("muhurtham");
+const muhurthamCouple = document.getElementById("muhurthamCouple");
+const muhurthamPillar = document.getElementById("muhurthamPillar");
+const muhurthamBg = document.querySelector(".muhurtham-bg");
+
+let muhurthamScrollTarget = 0;
+
+function clamp(value, min, max) {
+    return Math.min(Math.max(value, min), max);
+}
+
+function updateMuhurthamParallax() {
+
+    if (!muhurthamSection) return;
+
+    const rect = muhurthamSection.getBoundingClientRect();
+    const viewportHeight = window.innerHeight;
+
+    const start = viewportHeight * 0.85;
+    const end = viewportHeight * 0.20;
+
+    const progress = clamp(
+        (start - rect.top) / (start - end),
+        0,
+        1
+    );
+
+    muhurthamScrollTarget += (progress - muhurthamScrollTarget) * 0.12;
+
+    const p = muhurthamScrollTarget;
+
+    /* Slide couple in horizontally from right (80%) to rest exactly at 0% */
+    const coupleX = (1 - p) * 80;
+
+    muhurthamCouple.style.transform = `translate3d(${coupleX}%, 0, 0)`;
+    muhurthamCouple.style.opacity = String(clamp(p * 2.5, 0, 1));
+
+    /* Slight background depth shift */
+    const bgY = -8 * p;
+    muhurthamBg.style.transform = `translate3d(0, ${bgY}px, 0)`;
+}
+
+function muhurthamParallaxLoop() {
+    updateMuhurthamParallax();
+    requestAnimationFrame(muhurthamParallaxLoop);
+}
+
+muhurthamParallaxLoop();
+
+
+/* =========================================================
+   GALLERY CAROUSEL
+========================================================= */
+
+const galleryTrack =
+    document.getElementById("galleryTrack");
+
+const slides =
+    document.querySelectorAll(".gallery-slide");
+
+const prevBtn =
+    document.getElementById("prevBtn");
+
+const nextBtn =
+    document.getElementById("nextBtn");
+
+const galleryDots =
+    document.getElementById("galleryDots");
+
+let currentSlide = 0;
+
+
+slides.forEach((slide, index) => {
+
+    const dot =
+        document.createElement("div");
+
+    dot.className =
+        "gallery-dot";
+
+    if (index === 0) {
+        dot.classList.add("active");
+    }
+
+    dot.addEventListener("click", () => {
+        currentSlide = index;
+        updateGallery();
+    });
+
+    galleryDots.appendChild(dot);
+
+});
+
+
+function updateGallery() {
+
+    galleryTrack.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+
+    document
+        .querySelectorAll(".gallery-dot")
+        .forEach((dot, index) => {
+
+            dot.classList.toggle(
+                "active",
+                index === currentSlide
+            );
+
+        });
+
+}
+
+
+nextBtn.addEventListener("click", () => {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    updateGallery();
+
+});
+
+
+prevBtn.addEventListener("click", () => {
+
+    currentSlide--;
+
+    if (currentSlide < 0) {
+        currentSlide = slides.length - 1;
+    }
+
+    updateGallery();
+
+});
+
+
+setInterval(() => {
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    updateGallery();
+
+}, 5000);
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+const weddingDate =
+    new Date("November 15, 2026 10:30:00").getTime();
+
+
+function updateCountdown() {
+
+    const now =
+        new Date().getTime();
+
+    const difference =
+        weddingDate - now;
+
+
+    if (difference <= 0) {
+
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+
+        return;
+    }
+
+
+    const days =
+        Math.floor(
+            difference /
+            (1000 * 60 * 60 * 24)
+        );
+
+
+    const hours =
+        Math.floor(
+            (difference /
+            (1000 * 60 * 60)) % 24
+        );
+
+
+    const minutes =
+        Math.floor(
+            (difference /
+            (1000 * 60)) % 60
+        );
+
+
+    const seconds =
+        Math.floor(
+            (difference / 1000) % 60
+        );
+
+
+    document.getElementById("days")
+        .textContent =
+        String(days).padStart(2, "0");
+
+
+    document.getElementById("hours")
+        .textContent =
+        String(hours).padStart(2, "0");
+
+
+    document.getElementById("minutes")
+        .textContent =
+        String(minutes).padStart(2, "0");
+
+
+    document.getElementById("seconds")
+        .textContent =
+        String(seconds).padStart(2, "0");
+
+}
+
+updateCountdown();
+
+setInterval(updateCountdown, 1000);
+
+</script>
+
+</body>
+</html>
